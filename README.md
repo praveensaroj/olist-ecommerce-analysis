@@ -118,7 +118,7 @@ The SQL analysis was completed in three stages:
 
 ### Key Insights
 
-* Total Revenue reached **₹16.01M** from approximately **99K orders**.
+* Total Revenue reached **R$16.01M** from approximately **99K orders**.
 * São Paulo generated the highest revenue, contributing nearly one-third of total sales.
 * Health & Beauty and Watches & Gifts were the highest revenue-generating product categories.
 * Credit Card accounted for the majority of customer payments.
